@@ -4,7 +4,7 @@ A one-page view of a company's filings for business owners, CAs and lawyers: wha
 
 The bundled company, Tarangini Packaging Private Limited, and all its figures are made up.
 
-**Live site:** [https://filing-story-vedansh.netlify.app/](https://filing-story-vedansh.netlify.app/)
+**Live site:** [https://file-story-4yay.vercel.app/](https://file-story-4yay.vercel.app/)
 
 ## Features
 
